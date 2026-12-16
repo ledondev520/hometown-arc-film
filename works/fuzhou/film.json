@@ -1,0 +1,9 @@
+{
+  "title": "中国·福州",
+  "title_en": "FUZHOU · CHINA",
+  "seal": "福州",
+  "ending": ["山海入怀", "有福之州"],
+  "accent_char": "福",
+  "font": "/System/Library/Fonts/Supplemental/Songti.ttc",
+  "font_index": {"regular": 6, "bold": 1, "latin": 3, "seal": 0}
+}

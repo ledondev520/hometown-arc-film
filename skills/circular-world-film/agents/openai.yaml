@@ -1,0 +1,4 @@
+interface:
+  display_name: "咫尺万象 · 圆形物质概念片"
+  short_description: "任意文化与主题的圆弧概念片：固定复古画风与逐帧卡点，支持图片推近或图生视频"
+  default_prompt: "用 $circular-world-film 帮我确定主题和文案，制作一支保持圆弧锚点、复古质感与固定卡点的概念片。"
